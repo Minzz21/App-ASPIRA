@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/ring_middle" />
+    <size
+        android:width="210dp"
+        android:height="210dp" />
+</shape>
